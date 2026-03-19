@@ -1,0 +1,139 @@
+/* 1. 基础重置：消除浏览器默认间距，确保宽度计算准确 */
+* {
+    box-sizing: border-box; /* 核心：防止 padding 把框撑大 */
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #f4f7f6; /* 淡淡的灰色背景，护眼且高级 */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* 水平居中 */
+    padding: 40px 20px;
+}
+
+body {
+    background-color: #f4f7f6; /* 淡淡的灰色背景，护眼且高级 */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center; /* 水平居中 */
+    padding: 40px 20px;
+}
+
+/* 2. 表单容器：像一张悬浮的白色卡片 */
+form {
+    background: white;
+    width: 100%;
+    max-width: 500px; /* 电脑上最大宽度，手机上自动缩放 */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); /* 柔和的阴影 */
+}
+
+h2 {
+    color: #51247a; /* UQ 紫色，显得专业 */
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* 3. 表单项布局：让每个输入框都有呼吸空间 */
+div {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    /* 标签独占一行 */
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+/*4. 输入框通用设计：边框 圆角 文字大小 */
+input[
+    type="text"
+    ],
+input[
+    type="email"
+],
+input[
+    type="password"
+],
+input[
+    type="date"
+],
+select,
+textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #dce1e5;
+    border-radius: 8px;
+    font: size 14px;
+    transition: all 0.3s ease;
+    /* 丝滑过渡动画的基础 */
+}
+/* 5. 交互：鼠标点进去（Focus）时的视觉反馈 */
+input:focus, select:focus, textarea:focus {
+    border-color: #51247a; /* 变紫色 */
+    outline: none; /* 去掉浏览器自带的丑蓝色外框 */
+    box-shadow: 0 0 0 3px rgba(81, 36, 122, 0.1); /* 淡淡的紫色光晕 */
+    background-color: #fdfbff;
+}
+
+/* 6. 单选框（Gender）的特殊处理 */
+fieldset {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #51247a;
+    padding: 0 10px;
+}
+
+/* 让单选框和文字横向排开 */
+fieldset label {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 15px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    width: auto; /* 覆盖上面的 100% 宽度 */
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+/* 7. 关于我（Textarea）防止乱拉伸 */
+textarea {
+    height: 100px;
+    resize: vertical; /* 只允许上下拉，不允许左右拉坏布局 */
+}
+
+/* 8. 提交按钮：色彩、形状和 Hover 效果 */
+.submitbutton {
+    width: 100%;
+    padding: 14px;
+    background-color: #51247a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s; /* 动画效果 */
+}
+
+/* 交互：鼠标悬停（Hover） */
+.submitbutton:hover {
+    background-color: #3b1a5a; /* 颜色加深 */
+    transform: translateY(-2px); /* 微微向上浮动，增加点击欲望 */
+}
+
+/* 交互：点击瞬间（Active） */
+.submitbutton:active {
+    transform: translateY(0); /* 按下去的感觉 */
+}

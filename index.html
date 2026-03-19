@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>User Registration</h2>
+    <form action="#" method="POST">
+    <div> 
+    <label for="firstname">First name</label>
+    <input id="firstname" name="firstname" type="text" required minlength="3"
+        maxlength="10" placeholder="please enter your username" required/>
+       
+    <label for="lastname">Last name</label>
+    <input id="lastname" name="lastname" type="text" required minlength="3"
+        maxlength="10" placeholder="please enter your username" />    
+</div>
+
+<div>
+    <label for="email">Email adress</label>
+    <input type="email" id="email" placeholder="example@uq.edu.au" required/>
+</div>
+    <div>
+        <label for="password">Password</label>
+        <input type="password"   id="password" 
+        placeholder="please enter password" 
+        maxlength="10" minlength="3" required 
+        autocomplete="new-password"/>
+        <label for="confirm-pwd">Confirm Password:</label>
+        <input type="password" 
+        id="confirm-pwd" 
+        name="confirm_password" 
+        required 
+        minlength="3"
+        autocomplete="new-password" 
+        placeholder="please enter again">
+    </div>
+    <div>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" 
+           id="dob" 
+           name="date_of_birth" 
+           min="1920-01-01" 
+           max="2026-03-18" 
+           required>
+    
+    </div>
+
+    <fieldset>
+    
+    <legend>Gender</legend>
+    
+        
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" value="male" required />  
+        <!-- /*用相同的name呈现只能选一个的效果*/ -->
+
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female" required/>
+        <label for="other">other</label>
+        <input type="radio" id="other" name="gender" value="other" required/>
+
+
+    </fieldset>
+
+    <div>
+        <label for="aboutme">aboutme</label>
+        <textarea id="aboutme"
+                    name="aboutme"
+                    placeholder="plz introduce urself"
+                    minlength="10"></textarea>
+
+    </div>
+    
+    
+    <div class="formgroup">
+
+        <label for="profession">Choose ur profession</label> 
+        <select id="profession" name="profession" required>
+            <option value="" disabled selected>
+                please select
+            </option>
+            <option value="webdev">webdev</option>
+            <option value="dateanalystics">data analystics</option>
+           <option value="ui-ux">UI__UX</option>
+            <option value="it-support">it-support</option>
+        </select>
+    </div>
+
+
+    <div>
+        <button type="submit" class="submitbutton">Register now</button>
+    </div>
+
+
+ </form>   
+</body>
+</html>
